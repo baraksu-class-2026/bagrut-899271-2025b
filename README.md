@@ -1,8 +1,10 @@
 ## Grade
 
-[![Grade](https://img.shields.io/badge/Grade-80%25-green)](https://github.com/baraksu-class-2026/-bagrut-899271-2025b/actions/runs/50522189324) *(Original: 100%, Penalties: -20)*
+[![Grade](https://img.shields.io/badge/Grade-75%25-green)](https://github.com/baraksu-class-2026/bagrut-899271-2025b/actions/runs/50535595385)
 
-## AI Code Review
+## Build with Maven
 
-⚠️ **AI Review Unavailable** (-20 points): OpenAI API key not configured. Please add OPENAI_API_KEY to repository secrets, or ask your teacher, Barak, to add a key for you.
+❌ **Build Failed** - [View Action](https://github.com/baraksu-class-2026/bagrut-899271-2025b/actions/runs/50535595385)
+
+
 
