@@ -1,7 +1,9 @@
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import org.junit.Ignore;
 import org.junit.runner.JUnitCore;
@@ -13,10 +15,10 @@ public class QTester {
 
   public static void main(String[] args) throws Exception {
     Path classDirectory =
-        Path.of(QTester.class.getProtectionDomain().getCodeSource().getLocation().toURI());
+        Paths.get(QTester.class.getProtectionDomain().getCodeSource().getLocation().toURI());
     List<Class<?>> testers = new ArrayList<>();
     try (Stream<Path> files = Files.list(classDirectory)) {
-      for (Path file : files.sorted().toList()) {
+      for (Path file : files.sorted().collect(Collectors.toList())) {
         String name = file.getFileName().toString();
         if (name.endsWith("Tester.class") && !name.equals("QTester.class") && !name.contains("$")) {
           testers.add(Class.forName(name.substring(0, name.length() - ".class".length())));
